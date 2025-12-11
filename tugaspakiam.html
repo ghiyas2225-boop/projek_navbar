@@ -1,0 +1,90 @@
+<!Doctype html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE-edge">
+	<meta name="viewport" content="width=device-width, inital-scale=1.0">
+	<title>latihan navbar</title>
+	
+	<style>
+			.navbar {
+				position: flex;
+				width: 100%
+				color: blue;
+				background-color: #222;
+				height: 60px;
+				display: flex;
+				top: 0;
+				box-sizing: border-box;
+				z-index: 1000;
+				align-items: center;
+				justify-content: space-between;
+			}
+			
+			.nav-links {
+				list-style: none;
+				display: flex;
+				gap: 25px;
+
+			}
+			.nav-links li a {
+				color: #ADD8E6;
+				text-decoration: none;
+				font-size: 17px;
+				transition: 0.3s;
+				margin-right: 50px;
+				
+				background-color: black;
+				color: #007bff;
+				padding: 10px 20px;
+				border-radius: 25%;
+				
+		
+			}
+			
+			.nav-links li a:hover {
+				background-color: white;
+				color: pink;
+			}
+			
+			
+			#content {
+				padding: 80px 20px;
+				background:linear-gradient(135deg, #6a5af9, #5ac8fa);
+				color: white;
+				box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+			}
+			
+			.logo {
+				color: white;
+				text-shadow: 0 0 7px; 
+				margin-left: 10px;
+				font-size: 25px;
+				font-weight: bold;
+				background-color: gray;
+				border-radius: 50%
+			}
+			
+	</style>
+	
+	
+</head>
+<body>
+	
+	<nav class="navbar">
+	<div class="logo">
+		BRIANOW
+	</div>
+		<ul class="nav-links">
+		<li><a href="#">Beranda</a></li>
+		<li><a href="#">Profil</a></li>
+		<li><a href="#">Kontak</a></li>
+		<li><a href="#">Data Pengunjung</a></li>
+		</ul>
+	</nav>
+	<section id="content">
+		<h1>Selamat Datang!</h1>
+		<p>Semoga menikmati web saya...</p>
+	</section>
+ </body>
+</html>

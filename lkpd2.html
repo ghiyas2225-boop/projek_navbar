@@ -1,0 +1,56 @@
+<!Doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>java script</title>
+</head>
+
+<body>
+<script>
+// lkpd 2 no 1//
+let nama_karyawan= "ghiyas";
+let gaji_pokok=10000000;
+const tunjangan= 0.2 * gaji_pokok;
+const pajak= 0.15 * (gaji_pokok+tunjangan);
+const gaji_bersih=(gaji_pokok + tunjangan) - pajak;
+
+console.log(`nama karyawan adalah ${nama_karyawan}`)
+console.log(`tunjangan adalah ${tunjangan}`)
+console.log(`pajaknya adalah ${pajak}`)
+console.log("gaji bersihnya adalah" , gaji_bersih)
+
+
+//lkpd 2 nomer 2//
+   let jam = 1;
+   let menit= 30;
+   let detik= 40;
+   
+   let total_detik = (jam * 3600) + (menit * 60) + detik;
+   
+   console.log("total detik:", + total_detik);
+   
+
+// lkpd 2 nomer 3//
+
+    let totaldetik =5440
+	const totaljam = Math.floor(total_detik/ 3600) // 1,8//
+	//dia akan mengambil pembulatan menjadi 1 atau angka depannya//
+	const sisadetikjam= total_detik % 3600 //hasilnya 1840//
+	const detikmenit= Math.floor (sisadetikjam / 60) //1840 : 60 = 30,4//
+	const sisadetik= sisadetikjam % 60 // maka sisanya 40//
+	console.log (`jam : ${totaljam}`)
+	console.log (`menit : ${detikmenit}`)
+	console.log (`sisadetik :${sisadetik}`)
+	
+	 
+	 
+	 </script>
+	 
+</body>
+
+<html>
+
+
+  

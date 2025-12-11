@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To-Do List Modern</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Poppins', sans-serif;
+    }
+    body{
+        height:100vh;
+        background:linear-gradient(135deg,#4e9af1,#7f53ac,#ff6ec4);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        padding:20px;
+    }
+     
+    todo-container{
+        width:380px;
+        background: rgba(255,255,255,0.15);
+        backdrop-filter:blur(12px);
+        border-radius:20px;
+        padding:25px;
+        box-shadow:0 8px 25px rgba(0,0,0,0.1);
+        animation:fadeIn .7s ease;
+    }
+    
+    @keyframes fadein{
+        from{opacity:0; transform:translatey(10px);}
+        to{opacity:1; transform:translatey(0);}
+    }
+
+    h2{
+        text-align:center;
+        color:#fff;
+        margin-bottom:20px;
+        font-weight:600;
+        letter-spacing:1px;
+    }
+
+    input-area{
+        display:flex;
+        gap:10px;
+    }
+    input-area input{
+        flex:1;
+        padding:12px 15px;
+        border:none;
+        border-radius:10px;
+        outline:none;
+    }
+
+    input-area button{
+        padding:12px 18px;
+        background:#fff;
+        border:none;
+        border-radius:10px;
+        cursor:pointer;
+        font-weight:600;
+        transition:3s;
+    }
+
+    input-area button:hover{
+        background:#eee;
+
+    }
+
+    ul{
+        list-style:none;
+        margin-top:20px;
+
+    }
+
+
+    li
+        
+    
